@@ -1,0 +1,45 @@
+{
+  "name": "sumud-edu",
+  "description": "صُمود – SUMUD EDU: منصة تأسيس القراءة والكتابة للصف الأول في حالات الطوارئ",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "audio:status": "tsx scripts/audio/status.ts",
+    "audio:generate": "tsx scripts/audio/generate.ts",
+    "audio:review": "tsx scripts/audio/review.ts",
+    "audio:plan": "tsx scripts/audio/batch-plan.ts",
+    "audio:ingest": "tsx scripts/audio/batch-ingest.ts",
+    "audio:coverage": "tsx scripts/audio/coverage.ts",
+    "check:secrets": "node scripts/check-secrets.mjs",
+    "check": "npm run lint && npm run build && npm run audio:coverage && npm run check:secrets"
+  },
+  "dependencies": {
+    "@fontsource-variable/baloo-bhaijaan-2": "^5.3.0",
+    "@fontsource/noto-naskh-arabic": "^5.3.0",
+    "idb": "^8.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-pwa": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

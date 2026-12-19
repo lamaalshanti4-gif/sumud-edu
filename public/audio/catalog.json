@@ -1,0 +1,3344 @@
+{
+ "count": 269,
+ "entries": [
+  {
+   "id": "welcome",
+   "text": "مَرْحَبًا يا صَديقي! أَنا زَيْتونَة، وَسَأُرافِقُكَ في رِحْلَةِ الحُروف.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "ترحيب زيتونة"
+   ],
+   "file": "gen/common/prompt-27e17df3.mp3"
+  },
+  {
+   "id": "dictation_intro",
+   "text": "اِسْتَمِعْ جَيِّدًا، ثُمَّ اكْتُبِ الكَلِمَة.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "تعليمة الإملاء"
+   ],
+   "file": "gen/common/prompt-42b89b33.mp3"
+  },
+  {
+   "id": "fb:shown",
+   "text": "لا بَأْس! هٰذا هُوَ الجَوابُ الصَّحيح، تَذَكَّرْهُ مَعي.",
+   "kind": "feedback",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "بعد محاولتين: عرض الجواب بلطف"
+   ],
+   "file": "gen/common/feedback-4a59af32.mp3"
+  },
+  {
+   "id": "fb:ask_teacher",
+   "text": "اُطْلُبْ مِنْ مُعَلِّمِكَ أَنْ يَقْرَأَها لَك.",
+   "kind": "feedback",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "بديل صوتي حين لا يتوفر تسجيل المقطع المطلوب"
+   ],
+   "file": "gen/common/feedback-aeee08a7.mp3"
+  },
+  {
+   "id": "p:meet",
+   "text": "هَيّا نَتَعَرَّفُ حَرْفًا جَديدًا!",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "بداية الدرس (يتبعها اسم الحرف)"
+   ],
+   "file": "gen/common/prompt-8cda3600.mp3"
+  },
+  {
+   "id": "p:words",
+   "text": "هٰذِهِ كَلِماتُ دَرْسِنا مِنَ الكِتاب. اِلْمِسْ كُلَّ بِطاقَة!",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "كلمات الدرس"
+   ],
+   "file": "gen/common/prompt-a1b35ab0.mp3"
+  },
+  {
+   "id": "p:listen",
+   "text": "اِسْتَمِعْ جَيِّدًا: هَلْ تَسْمَعُ صَوْتَهُ في الكَلِمَة؟",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "نشاط الاستماع والتمييز (بعد اسم الحرف)"
+   ],
+   "file": "gen/common/prompt-c9ff8048.mp3"
+  },
+  {
+   "id": "p:sound_pics",
+   "text": "قُلِ اسْمَ كُلِّ صورَة، وَاخْتَرِ الصُّوَرَ الَّتي في اسْمِها صَوْتُه.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "صوت الحرف في الصور"
+   ],
+   "file": "gen/common/prompt-5282ab76.mp3"
+  },
+  {
+   "id": "p:syl_intro",
+   "text": "يَتَغَيَّرُ صَوْتُ الحَرْفِ مَعَ المَدِّ وَالحَرَكَة. اُنْظُرْ وَاسْتَمِع.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "عرض المقاطع"
+   ],
+   "file": "gen/common/prompt-347fbbc4.mp3"
+  },
+  {
+   "id": "p:syl_pick",
+   "text": "اِسْتَمِعْ، ثُمَّ اخْتَرِ المَقْطَعَ الَّذي تَسْمَعُه.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "سؤال المقطع (يتبعه المقطع)"
+   ],
+   "file": "gen/common/prompt-72fa5a6b.mp3"
+  },
+  {
+   "id": "p:where",
+   "text": "أَيْنَ هُوَ؟ اِنْتَبِهْ، بَعْضُ الحُروفِ تُشْبِهُه!",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اختيار الحرف بين حروف متشابهة"
+   ],
+   "file": "gen/common/prompt-1805e796.mp3"
+  },
+  {
+   "id": "p:find_in_word",
+   "text": "اِلْمِسْهُ في الكَلِمَة.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اختيار الحرف داخل كلمة"
+   ],
+   "file": "gen/common/prompt-61b6641b.mp3"
+  },
+  {
+   "id": "p:match_pic",
+   "text": "صِلْ كُلَّ صورَةٍ بِكَلِمَتِها.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "المطابقة بالصور"
+   ],
+   "file": "gen/common/prompt-27887783.mp3"
+  },
+  {
+   "id": "p:match_word",
+   "text": "صِلْ كُلَّ كَلِمَةٍ بِالكَلِمَةِ نَفْسِها.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "المطابقة بالكلمات"
+   ],
+   "file": "gen/common/prompt-aafe0a3d.mp3"
+  },
+  {
+   "id": "p:reading",
+   "text": "اِقْرَأِ الجُمْلَةَ، ثُمَّ رَتِّبْ كَلِماتِها.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "قراءة جملة الكتاب وترتيبها"
+   ],
+   "file": "gen/common/prompt-0017a845.mp3"
+  },
+  {
+   "id": "p:write",
+   "text": "مَرِّرْ إِصْبَعَكَ بِبُطْءٍ فَوْقَ الحَرْف.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "الكتابة بالإصبع"
+   ],
+   "file": "gen/common/prompt-ff0c8532.mp3"
+  },
+  {
+   "id": "p:drills",
+   "text": "تَدْريباتٌ سَريعَةٌ عَلى ما تَعَلَّمْت.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "التدريبات المتنوعة"
+   ],
+   "file": "gen/common/prompt-e9081a41.mp3"
+  },
+  {
+   "id": "p:quiz",
+   "text": "اِخْتِبارٌ قَصير. أَنْتَ قادِر!",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "الاختبار القصير"
+   ],
+   "file": "gen/common/prompt-90fd2532.mp3"
+  },
+  {
+   "id": "p:finish",
+   "text": "أَحْسَنْتَ! أَنْهَيْتَ الدَّرْس.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "نهاية الدرس"
+   ],
+   "file": "gen/common/prompt-e506a8e8.mp3"
+  },
+  {
+   "id": "p:mastered",
+   "text": "رائِع! أَتْقَنْتَ هٰذا الحَرْف!",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "نهاية الدرس مع الإتقان"
+   ],
+   "file": "gen/common/prompt-a01a74dc.mp3"
+  },
+  {
+   "id": "q:which_word",
+   "text": "في أَيِّ كَلِمَةٍ تَجِدُه؟",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "سؤال: في أي كلمة الحرف"
+   ],
+   "file": "gen/common/prompt-a439f448.mp3"
+  },
+  {
+   "id": "q:missing",
+   "text": "أَكْمِلِ الكَلِمَةَ بِالحَرْفِ النّاقِص.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "سؤال: الحرف الناقص"
+   ],
+   "file": "gen/common/prompt-45294b46.mp3"
+  },
+  {
+   "id": "q:count",
+   "text": "كَمْ مَرَّةً وَرَدَ في هٰذِهِ الكَلِمَة؟",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "سؤال: كم مرة ورد الحرف (تتبعه الكلمة)"
+   ],
+   "file": "gen/common/prompt-c3e23999.mp3"
+  },
+  {
+   "id": "q:which_pic",
+   "text": "أَيُّ صورَةٍ في اسْمِها صَوْتُه؟",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "سؤال: أي صورة فيها صوت الحرف"
+   ],
+   "file": "gen/common/prompt-a6955490.mp3"
+  },
+  {
+   "id": "q:first",
+   "text": "بِأَيِّ حَرْفٍ تَبْدَأُ هٰذِهِ الكَلِمَة؟",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "سؤال: الحرف الأول (تتبعه الكلمة)"
+   ],
+   "file": "gen/common/prompt-19ec3598.mp3"
+  },
+  {
+   "id": "q:letters_count",
+   "text": "كَمْ حَرْفًا في هٰذِهِ الكَلِمَة؟",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "سؤال: عدد الحروف (تتبعه الكلمة)"
+   ],
+   "file": "gen/common/prompt-53bccec7.mp3"
+  },
+  {
+   "id": "p:diag_intro",
+   "text": "هٰذِهِ لَيْسَتِ امْتِحانًا! سَنَلْعَبُ لُعْبَةً صَغيرَةً لِنَعْرِفَ مِنْ أَيْنَ نَبْدَأ.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "مقدمة الاختبار التشخيصي"
+   ],
+   "file": "gen/common/prompt-25b708cd.mp3"
+  },
+  {
+   "id": "p:diag_done",
+   "text": "أَحْسَنْتَ! عَرَفْنا مِنْ أَيْنَ نَبْدَأ. شَجَرَتُكَ تَنْتَظِرُك!",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "نهاية الاختبار التشخيصي"
+   ],
+   "file": "gen/common/prompt-40acc94d.mp3"
+  },
+  {
+   "id": "p:map_next",
+   "text": "وَرَقَتُكَ التّالِيَة:",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "شجرة الزيتون: الدرس التالي (يتبعها اسم الحرف)"
+   ],
+   "file": "gen/common/prompt-d5501681.mp3"
+  },
+  {
+   "id": "p:syl_build",
+   "text": "اِخْتَرْ حَرْفًا، ثُمَّ اخْتَرْ حَرَكَةً أَوْ مَدًّا، وَاقْرَأِ المَقْطَع.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "تركيب المقاطع"
+   ],
+   "file": "gen/common/prompt-2a5d06e2.mp3"
+  },
+  {
+   "id": "p:word_build",
+   "text": "رَتِّبِ الحُروفَ لِتُكَوِّنَ الكَلِمَة. اِبْدَأْ مِنَ اليَمين.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "تركيب الكلمات"
+   ],
+   "file": "gen/common/prompt-d7db22e4.mp3"
+  },
+  {
+   "id": "p:practice",
+   "text": "اِخْتَرْ تَدْريبًا! خَمْسَةُ أَسْئِلَةٍ قَصيرَة.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "شاشة التدريبات"
+   ],
+   "file": "gen/common/prompt-3ab5e1c6.mp3"
+  },
+  {
+   "id": "p:pick_game",
+   "text": "اِقْطِفْ كُلَّ زَيْتونَةٍ عَلَيْها هٰذا الحَرْف.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "لعبة اقطف الزيتونة (بعد اسم الحرف)"
+   ],
+   "file": "gen/common/prompt-77954aed.mp3"
+  },
+  {
+   "id": "p:memory",
+   "text": "اِقْلِبْ بِطاقَتَيْن: حَرْفًا، وَكَلِمَةً فيها هٰذا الحَرْف.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "لعبة الذاكرة"
+   ],
+   "file": "gen/common/prompt-be4d8fc8.mp3"
+  },
+  {
+   "id": "p:review_pass",
+   "text": "رائِع! أَتْقَنْتَ هٰذِهِ المَجْموعَة!",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "نجاح المراجعة"
+   ],
+   "file": "gen/common/prompt-0058e031.mp3"
+  },
+  {
+   "id": "p:review_more",
+   "text": "عَمَلٌ جَميل! لِنَتَدَرَّبْ قَليلًا ثُمَّ نَعودُ لِلْمُراجَعَة.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "مراجعة تحتاج تدريبًا"
+   ],
+   "file": "gen/common/prompt-ab4b6bc9.mp3"
+  },
+  {
+   "id": "p:harakat",
+   "text": "الحَرَكَةُ تُغَيِّرُ صَوْتَ الحَرْف.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "الدرس المصغّر: الحركات"
+   ],
+   "file": "gen/common/prompt-d631703b.mp3"
+  },
+  {
+   "id": "p:mudood",
+   "text": "نَمُدُّ الصَّوْتَ مَعَ الأَلِفِ وَالواوِ وَالياء.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "الدرس المصغّر: المدود"
+   ],
+   "file": "gen/common/prompt-4affc633.mp3"
+  },
+  {
+   "id": "p:feelings",
+   "text": "كَيْفَ تَشْعُرُ اليَوْم؟ اِخْتَرِ الوَجْهَ الَّذي يُشْبِهُك.",
+   "kind": "prompt",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "ركن المشاعر"
+   ],
+   "file": "gen/common/prompt-95a40372.mp3"
+  },
+  {
+   "id": "praise",
+   "text": "أَحْسَنْتَ! عَمَلٌ رائِع.",
+   "kind": "feedback",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "تعزيز: أحسنت! عمل رائع."
+   ],
+   "file": "gen/common/feedback-c3ac6729.mp3"
+  },
+  {
+   "id": "fb:praise:1",
+   "text": "رائِع!",
+   "kind": "feedback",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "تعزيز: رائع!"
+   ],
+   "file": "gen/common/feedback-82b5369c.mp3"
+  },
+  {
+   "id": "fb:praise:2",
+   "text": "عَمَلٌ جَميل!",
+   "kind": "feedback",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "تعزيز: عمل جميل!"
+   ],
+   "file": "gen/common/feedback-85b53b55.mp3"
+  },
+  {
+   "id": "fb:praise:3",
+   "text": "مُمْتاز!",
+   "kind": "feedback",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "تعزيز: ممتاز!"
+   ],
+   "file": "gen/common/feedback-84b539c2.mp3"
+  },
+  {
+   "id": "fb:praise:4",
+   "text": "أَنْتَ تَتَقَدَّم!",
+   "kind": "feedback",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "تعزيز: أنت تتقدّم!"
+   ],
+   "file": "gen/common/feedback-7fb531e3.mp3"
+  },
+  {
+   "id": "retry",
+   "text": "لا بَأْس، لِنُحاوِلْ مَعًا مَرَّةً أُخْرى.",
+   "kind": "feedback",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "تشجيع: لا بأس، لنحاول معًا مرة أخرى"
+   ],
+   "file": "gen/common/feedback-da79aab9.mp3"
+  },
+  {
+   "id": "fb:retry:1",
+   "text": "اِقْتَرَبْت! جَرِّبْ مَرَّةً أُخْرى.",
+   "kind": "feedback",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "تشجيع: اقتربت! جرّب مرة أخرى"
+   ],
+   "file": "gen/common/feedback-9b8b230c.mp3"
+  },
+  {
+   "id": "fb:retry:2",
+   "text": "خُطْوَةٌ جَميلَة، لِنُكْمِلْ مَعًا.",
+   "kind": "feedback",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "تشجيع: خطوة جميلة، لنكمل معًا"
+   ],
+   "file": "gen/common/feedback-9e8b27c5.mp3"
+  },
+  {
+   "id": "mood:happy",
+   "text": "يُسْعِدُني أَنَّكَ سَعيد!",
+   "kind": "sel",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "ركن المشاعر"
+   ],
+   "file": "gen/common/sel-75854de2.mp3"
+  },
+  {
+   "id": "mood:calm",
+   "text": "جَميلٌ أَنْ تَشْعُرَ بِالهُدوء. لِنَتَعَلَّمْ بِهُدوءٍ مَعًا.",
+   "kind": "sel",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "ركن المشاعر"
+   ],
+   "file": "gen/common/sel-5d60cc1f.mp3"
+  },
+  {
+   "id": "mood:tired",
+   "text": "لا بَأْسَ أَنْ نَتْعَب. يُمْكِنُنا أَنْ نَرْتاحَ قَليلًا.",
+   "kind": "sel",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "ركن المشاعر"
+   ],
+   "file": "gen/common/sel-36ae6272.mp3"
+  },
+  {
+   "id": "mood:sad",
+   "text": "كُلُّ المَشاعِرِ مَقْبولَة. أَنا هُنا مَعَك.",
+   "kind": "sel",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "ركن المشاعر"
+   ],
+   "file": "gen/common/sel-b2e56180.mp3"
+  },
+  {
+   "id": "mood:scared",
+   "text": "أَنْتَ لَسْتَ وَحْدَك. لِنَتَنَفَّسْ مَعًا بِبُطْء.",
+   "kind": "sel",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "ركن المشاعر"
+   ],
+   "file": "gen/common/sel-abf0a190.mp3"
+  },
+  {
+   "id": "ln:ra",
+   "text": "حَرْفُ الرّاء.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ر)"
+   ],
+   "file": "gen/common/letter_name-3ad06542.mp3"
+  },
+  {
+   "id": "ln:dal",
+   "text": "حَرْفُ الدّال.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (د)"
+   ],
+   "file": "gen/common/letter_name-b40e7b44.mp3"
+  },
+  {
+   "id": "ln:ba",
+   "text": "حَرْفُ الباء.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ب)"
+   ],
+   "file": "gen/common/letter_name-1af74252.mp3"
+  },
+  {
+   "id": "ln:mim",
+   "text": "حَرْفُ الميم.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (م)"
+   ],
+   "file": "gen/common/letter_name-dfcd99e0.mp3"
+  },
+  {
+   "id": "ln:nun",
+   "text": "حَرْفُ النّون.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ن)"
+   ],
+   "file": "gen/common/letter_name-740037a4.mp3"
+  },
+  {
+   "id": "ln:sin",
+   "text": "حَرْفُ السّين.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (س)"
+   ],
+   "file": "gen/common/letter_name-774215fb.mp3"
+  },
+  {
+   "id": "ln:zay",
+   "text": "حَرْفُ الزّاي.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ز)"
+   ],
+   "file": "gen/common/letter_name-67fe0bf9.mp3"
+  },
+  {
+   "id": "ln:ha",
+   "text": "حَرْفُ الحاء.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ح)"
+   ],
+   "file": "gen/common/letter_name-36e863dc.mp3"
+  },
+  {
+   "id": "ln:lam",
+   "text": "حَرْفُ اللّام.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ل)"
+   ],
+   "file": "gen/common/letter_name-6e77c84f.mp3"
+  },
+  {
+   "id": "ln:ta",
+   "text": "حَرْفُ التّاء.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ت)"
+   ],
+   "file": "gen/common/letter_name-2eca4230.mp3"
+  },
+  {
+   "id": "ln:jim",
+   "text": "حَرْفُ الجيم.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ج)"
+   ],
+   "file": "gen/common/letter_name-4b92da8d.mp3"
+  },
+  {
+   "id": "ln:fa",
+   "text": "حَرْفُ الفاء.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ف)"
+   ],
+   "file": "gen/common/letter_name-42ecf3ee.mp3"
+  },
+  {
+   "id": "ln:ayn",
+   "text": "حَرْفُ العين.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ع)"
+   ],
+   "file": "gen/common/letter_name-1dee2955.mp3"
+  },
+  {
+   "id": "ln:shin",
+   "text": "حَرْفُ الشّين.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ش)"
+   ],
+   "file": "gen/common/letter_name-e533d9fb.mp3"
+  },
+  {
+   "id": "ln:sad",
+   "text": "حَرْفُ الصّاد.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ص)"
+   ],
+   "file": "gen/common/letter_name-812d0b01.mp3"
+  },
+  {
+   "id": "ln:qaf",
+   "text": "حَرْفُ القاف.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ق)"
+   ],
+   "file": "gen/common/letter_name-485d1555.mp3"
+  },
+  {
+   "id": "ln:tha",
+   "text": "حَرْفُ الثّاء.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (ث)"
+   ],
+   "file": "gen/common/letter_name-0d7c4b4e.mp3"
+  },
+  {
+   "id": "ln:kha",
+   "text": "حَرْفُ الخاء.",
+   "kind": "letter_name",
+   "lessons": [
+    "common"
+   ],
+   "uses": [
+    "اسم الحرف قبل التعليمات (خ)"
+   ],
+   "file": "gen/common/letter_name-e74d8dc7.mp3"
+  },
+  {
+   "id": "name_sound:ra",
+   "text": "هَذا حَرْفُ الرّاء. اِسْمُهُ: راء. وَصَوْتُهُ: رْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "ra"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/ra/name_sound-d2fbb945.mp3"
+  },
+  {
+   "id": "l1:listen_prompt",
+   "text": "اِسْتَمِعْ جَيِّدًا: هَلْ تَسْمَعُ صَوْتَ الرّاءِ في الكَلِمَة؟",
+   "kind": "prompt",
+   "lessons": [
+    "ra"
+   ],
+   "uses": [
+    "تعليمات نشاط الاستماع"
+   ],
+   "file": "gen/ra/prompt-a549ef3e.mp3"
+  },
+  {
+   "id": "word:راعي",
+   "text": "راعي",
+   "kind": "word",
+   "lessons": [
+    "ra",
+    "dal"
+   ],
+   "uses": [
+    "كلمة «راعي»",
+    "كلمة الدرس «راعي»",
+    "كلمة تمييز «راعي» (من الدرس 1)"
+   ],
+   "file": "gen/ra/word-954a8366.mp3"
+  },
+  {
+   "id": "word:رامي",
+   "text": "رامي",
+   "kind": "word",
+   "lessons": [
+    "ra",
+    "dal",
+    "mim"
+   ],
+   "uses": [
+    "كلمة «رامي»",
+    "كلمة الدرس «رامي»",
+    "كلمة تمييز «رامي» (من الدرس 1)"
+   ],
+   "file": "gen/ra/word-dcb6c212.mp3"
+  },
+  {
+   "id": "word:راما",
+   "text": "راما",
+   "kind": "word",
+   "lessons": [
+    "ra",
+    "dal"
+   ],
+   "uses": [
+    "كلمة «راما»",
+    "كلمة الدرس «راما»",
+    "كلمة تمييز «راما» (من الدرس 1)"
+   ],
+   "file": "gen/ra/word-81b632d1.mp3"
+  },
+  {
+   "id": "word:دار",
+   "text": "دار",
+   "kind": "word",
+   "lessons": [
+    "ra",
+    "dal",
+    "ba"
+   ],
+   "uses": [
+    "كلمة «دار»",
+    "كلمة الدرس «دار»",
+    "كلمة تمييز «دار» (من الدرس 2)"
+   ],
+   "file": "gen/ra/word-2a1f76fe.mp3"
+  },
+  {
+   "id": "word:باب",
+   "text": "باب",
+   "kind": "word",
+   "lessons": [
+    "ra",
+    "ba",
+    "mim"
+   ],
+   "uses": [
+    "كلمة «باب»",
+    "كلمة تمييز «باب» (من الدرس 3)",
+    "كلمة الدرس «باب»"
+   ],
+   "file": "gen/ra/word-07a8bc28.mp3"
+  },
+  {
+   "id": "word:دود",
+   "text": "دود",
+   "kind": "word",
+   "lessons": [
+    "ra",
+    "dal"
+   ],
+   "uses": [
+    "كلمة «دود»",
+    "كلمة تمييز «دود» (من الدرس 2)",
+    "كلمة الدرس «دود»"
+   ],
+   "file": "gen/ra/word-93309877.mp3"
+  },
+  {
+   "id": "syl:را",
+   "text": "را",
+   "kind": "syl",
+   "lessons": [
+    "ra"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/ra/syl-3ca8580f.mp3"
+  },
+  {
+   "id": "word:دانا",
+   "text": "دانا",
+   "kind": "word",
+   "lessons": [
+    "ra",
+    "dal",
+    "ba"
+   ],
+   "uses": [
+    "كلمة تمييز «دانا» (من الدرس 2)",
+    "كلمة الدرس «دانا»"
+   ],
+   "file": "gen/ra/word-786b67e0.mp3"
+  },
+  {
+   "id": "name_sound:dal",
+   "text": "هَذا حَرْفُ الدّال. اِسْمُهُ: دال. وَصَوْتُهُ: دْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "dal"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/dal/name_sound-f6404711.mp3"
+  },
+  {
+   "id": "syl:دا",
+   "text": "دا",
+   "kind": "syl",
+   "lessons": [
+    "dal"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/dal/syl-2cc8c67d.mp3"
+  },
+  {
+   "id": "syl:دو",
+   "text": "دو",
+   "kind": "syl",
+   "lessons": [
+    "dal"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/dal/syl-3dc8e140.mp3"
+  },
+  {
+   "id": "word:دور",
+   "text": "دور",
+   "kind": "word",
+   "lessons": [
+    "dal",
+    "ba"
+   ],
+   "uses": [
+    "كلمة الدرس «دور»",
+    "كلمة تمييز «دور» (من الدرس 2)"
+   ],
+   "file": "gen/dal/word-9930a1e9.mp3"
+  },
+  {
+   "id": "name_sound:ba",
+   "text": "هَذا حَرْفُ الباء. اِسْمُهُ: باء. وَصَوْتُهُ: بْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "ba"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/ba/name_sound-f322fb15.mp3"
+  },
+  {
+   "id": "syl:با",
+   "text": "با",
+   "kind": "syl",
+   "lessons": [
+    "ba"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/ba/syl-2ce6a79e.mp3"
+  },
+  {
+   "id": "syl:بو",
+   "text": "بو",
+   "kind": "syl",
+   "lessons": [
+    "ba"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/ba/syl-47e6d21f.mp3"
+  },
+  {
+   "id": "syl:بي",
+   "text": "بي",
+   "kind": "syl",
+   "lessons": [
+    "ba"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/ba/syl-49e6d545.mp3"
+  },
+  {
+   "id": "word:بوم",
+   "text": "بوم",
+   "kind": "word",
+   "lessons": [
+    "ba"
+   ],
+   "uses": [
+    "كلمة الدرس «بوم»"
+   ],
+   "file": "gen/ba/word-15170758.mp3"
+  },
+  {
+   "id": "word:بير",
+   "text": "بير",
+   "kind": "word",
+   "lessons": [
+    "ba",
+    "mim"
+   ],
+   "uses": [
+    "كلمة الدرس «بير»",
+    "كلمة تمييز «بير» (من الدرس 3)"
+   ],
+   "file": "gen/ba/word-7d1e32e2.mp3"
+  },
+  {
+   "id": "sentence:باب داري بير",
+   "text": "باب داري بير",
+   "kind": "sentence",
+   "lessons": [
+    "ba"
+   ],
+   "uses": [
+    "جملة الكتاب ص 33"
+   ],
+   "file": "gen/ba/sentence-75ea66c7.mp3"
+  },
+  {
+   "id": "name_sound:mim",
+   "text": "هَذا حَرْفُ الميم. اِسْمُهُ: ميم. وَصَوْتُهُ: مْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "mim"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/mim/name_sound-caa837e5.mp3"
+  },
+  {
+   "id": "syl:ما",
+   "text": "ما",
+   "kind": "syl",
+   "lessons": [
+    "mim"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/mim/syl-3c76bb43.mp3"
+  },
+  {
+   "id": "syl:مو",
+   "text": "مو",
+   "kind": "syl",
+   "lessons": [
+    "mim"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/mim/syl-a97766da.mp3"
+  },
+  {
+   "id": "syl:مي",
+   "text": "مي",
+   "kind": "syl",
+   "lessons": [
+    "mim"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/mim/syl-a77763b4.mp3"
+  },
+  {
+   "id": "word:ديما",
+   "text": "ديما",
+   "kind": "word",
+   "lessons": [
+    "mim",
+    "nun"
+   ],
+   "uses": [
+    "كلمة الدرس «ديما»",
+    "كلمة تمييز «ديما» (من الدرس 4)"
+   ],
+   "file": "gen/mim/word-a7704b14.mp3"
+  },
+  {
+   "id": "word:ناموس",
+   "text": "ناموس",
+   "kind": "word",
+   "lessons": [
+    "mim"
+   ],
+   "uses": [
+    "كلمة الدرس «ناموس»"
+   ],
+   "file": "gen/mim/word-4db43be4.mp3"
+  },
+  {
+   "id": "word:نادر",
+   "text": "نادر",
+   "kind": "word",
+   "lessons": [
+    "mim",
+    "nun",
+    "sin"
+   ],
+   "uses": [
+    "كلمة تمييز «نادر» (من الدرس 5)",
+    "كلمة الدرس «نادر»"
+   ],
+   "file": "gen/mim/word-5905c51a.mp3"
+  },
+  {
+   "id": "sentence:دار رامي",
+   "text": "دار رامي",
+   "kind": "sentence",
+   "lessons": [
+    "mim"
+   ],
+   "uses": [
+    "جملة الكتاب ص 43"
+   ],
+   "file": "gen/mim/sentence-22e6c14e.mp3"
+  },
+  {
+   "id": "name_sound:nun",
+   "text": "هَذا حَرْفُ النّون. اِسْمُهُ: نون. وَصَوْتُهُ: نْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "nun"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/nun/name_sound-566244c9.mp3"
+  },
+  {
+   "id": "syl:نا",
+   "text": "نا",
+   "kind": "syl",
+   "lessons": [
+    "nun"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/nun/syl-1c744a4c.mp3"
+  },
+  {
+   "id": "syl:نو",
+   "text": "نو",
+   "kind": "syl",
+   "lessons": [
+    "nun"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/nun/syl-8374ec71.mp3"
+  },
+  {
+   "id": "syl:ني",
+   "text": "ني",
+   "kind": "syl",
+   "lessons": [
+    "nun"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/nun/syl-8174e94b.mp3"
+  },
+  {
+   "id": "syl:نَ",
+   "text": "نَ",
+   "kind": "syl",
+   "lessons": [
+    "nun"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/nun/syl-8574ef97.mp3"
+  },
+  {
+   "id": "word:نور",
+   "text": "نور",
+   "kind": "word",
+   "lessons": [
+    "nun",
+    "sin"
+   ],
+   "uses": [
+    "كلمة الدرس «نور»",
+    "كلمة تمييز «نور» (من الدرس 5)"
+   ],
+   "file": "gen/nun/word-5378bc16.mp3"
+  },
+  {
+   "id": "word:راني",
+   "text": "راني",
+   "kind": "word",
+   "lessons": [
+    "nun",
+    "sin"
+   ],
+   "uses": [
+    "كلمة الدرس «راني»",
+    "كلمة تمييز «راني» (من الدرس 5)"
+   ],
+   "file": "gen/nun/word-deca18fd.mp3"
+  },
+  {
+   "id": "word:نَديم",
+   "text": "نَديم",
+   "kind": "word",
+   "lessons": [
+    "nun"
+   ],
+   "uses": [
+    "كلمة الدرس «نَديم»"
+   ],
+   "file": "gen/nun/word-beec9b6b.mp3"
+  },
+  {
+   "id": "word:رنين",
+   "text": "رنين",
+   "kind": "word",
+   "lessons": [
+    "nun"
+   ],
+   "uses": [
+    "كلمة الدرس «رنين»"
+   ],
+   "file": "gen/nun/word-11c2b21e.mp3"
+  },
+  {
+   "id": "word:سامي",
+   "text": "سامي",
+   "kind": "word",
+   "lessons": [
+    "nun",
+    "sin",
+    "zay"
+   ],
+   "uses": [
+    "كلمة تمييز «سامي» (من الدرس 6)",
+    "كلمة الدرس «سامي»"
+   ],
+   "file": "gen/nun/word-33be7a4c.mp3"
+  },
+  {
+   "id": "word:سوس",
+   "text": "سوس",
+   "kind": "word",
+   "lessons": [
+    "nun",
+    "sin",
+    "zay"
+   ],
+   "uses": [
+    "كلمة تمييز «سوس» (من الدرس 6)",
+    "كلمة الدرس «سوس»"
+   ],
+   "file": "gen/nun/word-c0388a77.mp3"
+  },
+  {
+   "id": "sentence:نامَ نَديم",
+   "text": "نامَ نَديم",
+   "kind": "sentence",
+   "lessons": [
+    "nun"
+   ],
+   "uses": [
+    "جملة الكتاب ص 50"
+   ],
+   "file": "gen/nun/sentence-3443656a.mp3"
+  },
+  {
+   "id": "sentence:دينار نورا",
+   "text": "دينار نورا",
+   "kind": "sentence",
+   "lessons": [
+    "nun"
+   ],
+   "uses": [
+    "جملة الكتاب ص 50"
+   ],
+   "file": "gen/nun/sentence-c93c236b.mp3"
+  },
+  {
+   "id": "name_sound:sin",
+   "text": "هَذا حَرْفُ السّين. اِسْمُهُ: سين. وَصَوْتُهُ: سْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "sin"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/sin/name_sound-d81211ba.mp3"
+  },
+  {
+   "id": "syl:سا",
+   "text": "سا",
+   "kind": "syl",
+   "lessons": [
+    "sin"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/sin/syl-2caa0db1.mp3"
+  },
+  {
+   "id": "syl:سو",
+   "text": "سو",
+   "kind": "syl",
+   "lessons": [
+    "sin"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/sin/syl-45aa350c.mp3"
+  },
+  {
+   "id": "syl:سي",
+   "text": "سي",
+   "kind": "syl",
+   "lessons": [
+    "sin"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/sin/syl-47aa3832.mp3"
+  },
+  {
+   "id": "syl:سَ",
+   "text": "سَ",
+   "kind": "syl",
+   "lessons": [
+    "sin"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/sin/syl-43aa31e6.mp3"
+  },
+  {
+   "id": "word:سيما",
+   "text": "سيما",
+   "kind": "word",
+   "lessons": [
+    "sin",
+    "zay"
+   ],
+   "uses": [
+    "كلمة الدرس «سيما»",
+    "كلمة تمييز «سيما» (من الدرس 6)"
+   ],
+   "file": "gen/sin/word-042297c0.mp3"
+  },
+  {
+   "id": "sentence:درس نسيم",
+   "text": "درس نسيم",
+   "kind": "sentence",
+   "lessons": [
+    "sin"
+   ],
+   "uses": [
+    "جملة الكتاب ص 58"
+   ],
+   "file": "gen/sin/sentence-6e48cd27.mp3"
+  },
+  {
+   "id": "sentence:سار سمير",
+   "text": "سار سمير",
+   "kind": "sentence",
+   "lessons": [
+    "sin"
+   ],
+   "uses": [
+    "جملة الكتاب ص 58"
+   ],
+   "file": "gen/sin/sentence-90bf521c.mp3"
+  },
+  {
+   "id": "name_sound:zay",
+   "text": "هَذا حَرْفُ الزّاي. اِسْمُهُ: زاي. وَصَوْتُهُ: زْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "zay"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/zay/name_sound-c57ae41c.mp3"
+  },
+  {
+   "id": "syl:زا",
+   "text": "زا",
+   "kind": "syl",
+   "lessons": [
+    "zay"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/zay/syl-4cac7ea8.mp3"
+  },
+  {
+   "id": "syl:زو",
+   "text": "زو",
+   "kind": "syl",
+   "lessons": [
+    "zay"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/zay/syl-6bacaf75.mp3"
+  },
+  {
+   "id": "syl:زي",
+   "text": "زي",
+   "kind": "syl",
+   "lessons": [
+    "zay"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/zay/syl-69acac4f.mp3"
+  },
+  {
+   "id": "syl:زَ",
+   "text": "زَ",
+   "kind": "syl",
+   "lessons": [
+    "zay"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/zay/syl-65aca603.mp3"
+  },
+  {
+   "id": "syl:زِ",
+   "text": "زِ",
+   "kind": "syl",
+   "lessons": [
+    "zay"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/zay/syl-63aca2dd.mp3"
+  },
+  {
+   "id": "word:نزار",
+   "text": "نزار",
+   "kind": "word",
+   "lessons": [
+    "zay",
+    "ha"
+   ],
+   "uses": [
+    "كلمة الدرس «نزار»",
+    "كلمة تمييز «نزار» (من الدرس 7)"
+   ],
+   "file": "gen/zay/word-a2adec09.mp3"
+  },
+  {
+   "id": "word:زير",
+   "text": "زير",
+   "kind": "word",
+   "lessons": [
+    "zay",
+    "ha"
+   ],
+   "uses": [
+    "كلمة الدرس «زير»",
+    "كلمة تمييز «زير» (من الدرس 7)"
+   ],
+   "file": "gen/zay/word-c8e1b5b4.mp3"
+  },
+  {
+   "id": "word:مازِن",
+   "text": "مازِن",
+   "kind": "word",
+   "lessons": [
+    "zay",
+    "ha"
+   ],
+   "uses": [
+    "كلمة الدرس «مازِن»",
+    "كلمة تمييز «مازِن» (من الدرس 7)"
+   ],
+   "file": "gen/zay/word-b91859fb.mp3"
+  },
+  {
+   "id": "sentence:زارَ مازِن دارَ سَمير",
+   "text": "زارَ مازِن دارَ سَمير",
+   "kind": "sentence",
+   "lessons": [
+    "zay"
+   ],
+   "uses": [
+    "جملة الكتاب ص 70"
+   ],
+   "file": "gen/zay/sentence-faf8bd86.mp3"
+  },
+  {
+   "id": "name_sound:ha",
+   "text": "هَذا حَرْفُ الحاء. اِسْمُهُ: حاء. وَصَوْتُهُ: حْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "ha"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/ha/name_sound-d731d98b.mp3"
+  },
+  {
+   "id": "syl:حا",
+   "text": "حا",
+   "kind": "syl",
+   "lessons": [
+    "ha"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/ha/syl-2cd9dbab.mp3"
+  },
+  {
+   "id": "syl:حو",
+   "text": "حو",
+   "kind": "syl",
+   "lessons": [
+    "ha"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/ha/syl-89da6e12.mp3"
+  },
+  {
+   "id": "syl:حي",
+   "text": "حي",
+   "kind": "syl",
+   "lessons": [
+    "ha"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/ha/syl-87da6aec.mp3"
+  },
+  {
+   "id": "syl:حَ",
+   "text": "حَ",
+   "kind": "syl",
+   "lessons": [
+    "ha"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/ha/syl-83da64a0.mp3"
+  },
+  {
+   "id": "syl:حِ",
+   "text": "حِ",
+   "kind": "syl",
+   "lessons": [
+    "ha"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/ha/syl-a1da93da.mp3"
+  },
+  {
+   "id": "word:حامد",
+   "text": "حامد",
+   "kind": "word",
+   "lessons": [
+    "ha",
+    "lam"
+   ],
+   "uses": [
+    "كلمة الدرس «حامد»",
+    "كلمة تمييز «حامد» (من الدرس 8)"
+   ],
+   "file": "gen/ha/word-38c94b15.mp3"
+  },
+  {
+   "id": "word:حور",
+   "text": "حور",
+   "kind": "word",
+   "lessons": [
+    "ha",
+    "lam"
+   ],
+   "uses": [
+    "كلمة الدرس «حور»",
+    "كلمة تمييز «حور» (من الدرس 8)"
+   ],
+   "file": "gen/ha/word-50675233.mp3"
+  },
+  {
+   "id": "word:حيتان",
+   "text": "حيتان",
+   "kind": "word",
+   "lessons": [
+    "ha",
+    "lam"
+   ],
+   "uses": [
+    "كلمة الدرس «حيتان»",
+    "كلمة تمييز «حيتان» (من الدرس 8)"
+   ],
+   "file": "gen/ha/word-1f6b265d.mp3"
+  },
+  {
+   "id": "sentence:رَبح حامد",
+   "text": "رَبح حامد",
+   "kind": "sentence",
+   "lessons": [
+    "ha"
+   ],
+   "uses": [
+    "جملة الكتاب ص 78"
+   ],
+   "file": "gen/ha/sentence-7506054a.mp3"
+  },
+  {
+   "id": "sentence:سبح باسم",
+   "text": "سبح باسم",
+   "kind": "sentence",
+   "lessons": [
+    "ha"
+   ],
+   "uses": [
+    "جملة الكتاب ص 78"
+   ],
+   "file": "gen/ha/sentence-8f99a481.mp3"
+  },
+  {
+   "id": "name_sound:lam",
+   "text": "هَذا حَرْفُ اللّام. اِسْمُهُ: لام. وَصَوْتُهُ: لْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "lam"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/lam/name_sound-5e519566.mp3"
+  },
+  {
+   "id": "syl:لا",
+   "text": "لا",
+   "kind": "syl",
+   "lessons": [
+    "lam"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/lam/syl-ac735e2a.mp3"
+  },
+  {
+   "id": "syl:لو",
+   "text": "لو",
+   "kind": "syl",
+   "lessons": [
+    "lam"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/lam/syl-3f72b293.mp3"
+  },
+  {
+   "id": "syl:لي",
+   "text": "لي",
+   "kind": "syl",
+   "lessons": [
+    "lam"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/lam/syl-4172b5b9.mp3"
+  },
+  {
+   "id": "syl:لَ",
+   "text": "لَ",
+   "kind": "syl",
+   "lessons": [
+    "lam"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/lam/syl-4572bc05.mp3"
+  },
+  {
+   "id": "syl:لِ",
+   "text": "لِ",
+   "kind": "syl",
+   "lessons": [
+    "lam"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/lam/syl-5772d85b.mp3"
+  },
+  {
+   "id": "word:بلال",
+   "text": "بلال",
+   "kind": "word",
+   "lessons": [
+    "lam",
+    "ta"
+   ],
+   "uses": [
+    "كلمة الدرس «بلال»",
+    "كلمة تمييز «بلال» (من الدرس 9)"
+   ],
+   "file": "gen/lam/word-2b71e1ca.mp3"
+  },
+  {
+   "id": "word:لولو",
+   "text": "لولو",
+   "kind": "word",
+   "lessons": [
+    "lam",
+    "ta"
+   ],
+   "uses": [
+    "كلمة الدرس «لولو»",
+    "كلمة تمييز «لولو» (من الدرس 9)"
+   ],
+   "file": "gen/lam/word-fefa2e35.mp3"
+  },
+  {
+   "id": "word:حليب",
+   "text": "حليب",
+   "kind": "word",
+   "lessons": [
+    "lam",
+    "ta"
+   ],
+   "uses": [
+    "كلمة الدرس «حليب»",
+    "كلمة تمييز «حليب» (من الدرس 9)"
+   ],
+   "file": "gen/lam/word-64bdfaf6.mp3"
+  },
+  {
+   "id": "sentence:لبس بلال",
+   "text": "لبس بلال",
+   "kind": "sentence",
+   "lessons": [
+    "lam"
+   ],
+   "uses": [
+    "جملة الكتاب ص 86"
+   ],
+   "file": "gen/lam/sentence-432a6cd2.mp3"
+  },
+  {
+   "id": "sentence:درس نبيل",
+   "text": "درس نبيل",
+   "kind": "sentence",
+   "lessons": [
+    "lam"
+   ],
+   "uses": [
+    "جملة الكتاب ص 86"
+   ],
+   "file": "gen/lam/sentence-a412fa59.mp3"
+  },
+  {
+   "id": "name_sound:ta",
+   "text": "هَذا حَرْفُ التّاء. اِسْمُهُ: تاء. وَصَوْتُهُ: تْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "ta"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/ta/name_sound-df004957.mp3"
+  },
+  {
+   "id": "syl:تا",
+   "text": "تا",
+   "kind": "syl",
+   "lessons": [
+    "ta"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/ta/syl-9cd4afc0.mp3"
+  },
+  {
+   "id": "syl:تو",
+   "text": "تو",
+   "kind": "syl",
+   "lessons": [
+    "ta"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/ta/syl-8bd494fd.mp3"
+  },
+  {
+   "id": "syl:تي",
+   "text": "تي",
+   "kind": "syl",
+   "lessons": [
+    "ta"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/ta/syl-89d491d7.mp3"
+  },
+  {
+   "id": "syl:تَ",
+   "text": "تَ",
+   "kind": "syl",
+   "lessons": [
+    "ta"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/ta/syl-85d48b8b.mp3"
+  },
+  {
+   "id": "syl:تِ",
+   "text": "تِ",
+   "kind": "syl",
+   "lessons": [
+    "ta"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/ta/syl-93d4a195.mp3"
+  },
+  {
+   "id": "syl:تُ",
+   "text": "تُ",
+   "kind": "syl",
+   "lessons": [
+    "ta"
+   ],
+   "uses": [
+    "مقطع: الضمة"
+   ],
+   "file": "gen/ta/syl-84d489f8.mp3"
+  },
+  {
+   "id": "word:تالا",
+   "text": "تالا",
+   "kind": "word",
+   "lessons": [
+    "ta",
+    "jim"
+   ],
+   "uses": [
+    "كلمة الدرس «تالا»",
+    "كلمة تمييز «تالا» (من الدرس 10)"
+   ],
+   "file": "gen/ta/word-ff2757bb.mp3"
+  },
+  {
+   "id": "word:توت",
+   "text": "توت",
+   "kind": "word",
+   "lessons": [
+    "ta",
+    "jim"
+   ],
+   "uses": [
+    "كلمة الدرس «توت»",
+    "كلمة تمييز «توت» (من الدرس 10)"
+   ],
+   "file": "gen/ta/word-b9e2945f.mp3"
+  },
+  {
+   "id": "word:تين",
+   "text": "تين",
+   "kind": "word",
+   "lessons": [
+    "ta",
+    "jim"
+   ],
+   "uses": [
+    "كلمة الدرس «تين»",
+    "كلمة تمييز «تين» (من الدرس 10)"
+   ],
+   "file": "gen/ta/word-edf3fb69.mp3"
+  },
+  {
+   "id": "word:تُراب",
+   "text": "تُراب",
+   "kind": "word",
+   "lessons": [
+    "ta"
+   ],
+   "uses": [
+    "كلمة الدرس «تُراب»"
+   ],
+   "file": "gen/ta/word-f74cac2a.mp3"
+  },
+  {
+   "id": "sentence:درس تميم",
+   "text": "درس تميم",
+   "kind": "sentence",
+   "lessons": [
+    "ta"
+   ],
+   "uses": [
+    "جملة الكتاب ص 99"
+   ],
+   "file": "gen/ta/sentence-25b535a5.mp3"
+  },
+  {
+   "id": "sentence:درست تالا",
+   "text": "درست تالا",
+   "kind": "sentence",
+   "lessons": [
+    "ta"
+   ],
+   "uses": [
+    "جملة الكتاب ص 99"
+   ],
+   "file": "gen/ta/sentence-fe82ca77.mp3"
+  },
+  {
+   "id": "name_sound:jim",
+   "text": "هَذا حَرْفُ الجيم. اِسْمُهُ: جيم. وَصَوْتُهُ: جْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "jim"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/jim/name_sound-7e950ab8.mp3"
+  },
+  {
+   "id": "syl:جا",
+   "text": "جا",
+   "kind": "syl",
+   "lessons": [
+    "jim"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/jim/syl-9cd67e92.mp3"
+  },
+  {
+   "id": "syl:جو",
+   "text": "جو",
+   "kind": "syl",
+   "lessons": [
+    "jim"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/jim/syl-3fd5ec2b.mp3"
+  },
+  {
+   "id": "syl:جي",
+   "text": "جي",
+   "kind": "syl",
+   "lessons": [
+    "jim"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/jim/syl-41d5ef51.mp3"
+  },
+  {
+   "id": "syl:جَ",
+   "text": "جَ",
+   "kind": "syl",
+   "lessons": [
+    "jim"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/jim/syl-45d5f59d.mp3"
+  },
+  {
+   "id": "syl:جِ",
+   "text": "جِ",
+   "kind": "syl",
+   "lessons": [
+    "jim"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/jim/syl-47d5f8c3.mp3"
+  },
+  {
+   "id": "syl:جُ",
+   "text": "جُ",
+   "kind": "syl",
+   "lessons": [
+    "jim"
+   ],
+   "uses": [
+    "مقطع: الضمة"
+   ],
+   "file": "gen/jim/syl-44d5f40a.mp3"
+  },
+  {
+   "id": "syl:جْ",
+   "text": "جْ",
+   "kind": "syl",
+   "lessons": [
+    "jim"
+   ],
+   "uses": [
+    "مقطع: السكون"
+   ],
+   "file": "gen/jim/syl-49d5fbe9.mp3"
+  },
+  {
+   "id": "word:جابر",
+   "text": "جابر",
+   "kind": "word",
+   "lessons": [
+    "jim",
+    "fa"
+   ],
+   "uses": [
+    "كلمة الدرس «جابر»",
+    "كلمة تمييز «جابر» (من الدرس 11)"
+   ],
+   "file": "gen/jim/word-8d44bc2f.mp3"
+  },
+  {
+   "id": "word:جود",
+   "text": "جود",
+   "kind": "word",
+   "lessons": [
+    "jim",
+    "fa"
+   ],
+   "uses": [
+    "كلمة الدرس «جود»",
+    "كلمة تمييز «جود» (من الدرس 11)"
+   ],
+   "file": "gen/jim/word-50337322.mp3"
+  },
+  {
+   "id": "word:ناجي",
+   "text": "ناجي",
+   "kind": "word",
+   "lessons": [
+    "jim",
+    "fa"
+   ],
+   "uses": [
+    "كلمة الدرس «ناجي»",
+    "كلمة تمييز «ناجي» (من الدرس 11)"
+   ],
+   "file": "gen/jim/word-960217b8.mp3"
+  },
+  {
+   "id": "sentence:رسم جلال دار حنين",
+   "text": "رسم جلال دار حنين",
+   "kind": "sentence",
+   "lessons": [
+    "jim"
+   ],
+   "uses": [
+    "جملة الكتاب ص 109"
+   ],
+   "file": "gen/jim/sentence-7ab886b8.mp3"
+  },
+  {
+   "id": "name_sound:fa",
+   "text": "هَذا حَرْفُ الفاء. اِسْمُهُ: فاء. وَصَوْتُهُ: فْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "fa"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/fa/name_sound-cb2d4979.mp3"
+  },
+  {
+   "id": "syl:فا",
+   "text": "فا",
+   "kind": "syl",
+   "lessons": [
+    "fa"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/fa/syl-1c81163f.mp3"
+  },
+  {
+   "id": "syl:فو",
+   "text": "فو",
+   "kind": "syl",
+   "lessons": [
+    "fa"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/fa/syl-4181507e.mp3"
+  },
+  {
+   "id": "syl:في",
+   "text": "في",
+   "kind": "syl",
+   "lessons": [
+    "fa"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/fa/syl-3f814d58.mp3"
+  },
+  {
+   "id": "syl:فَ",
+   "text": "فَ",
+   "kind": "syl",
+   "lessons": [
+    "fa"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/fa/syl-438153a4.mp3"
+  },
+  {
+   "id": "syl:فِ",
+   "text": "فِ",
+   "kind": "syl",
+   "lessons": [
+    "fa"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/fa/syl-49815d16.mp3"
+  },
+  {
+   "id": "syl:فُ",
+   "text": "فُ",
+   "kind": "syl",
+   "lessons": [
+    "fa"
+   ],
+   "uses": [
+    "مقطع: الضمة"
+   ],
+   "file": "gen/fa/syl-44815537.mp3"
+  },
+  {
+   "id": "syl:فْ",
+   "text": "فْ",
+   "kind": "syl",
+   "lessons": [
+    "fa"
+   ],
+   "uses": [
+    "مقطع: السكون"
+   ],
+   "file": "gen/fa/syl-478159f0.mp3"
+  },
+  {
+   "id": "word:فارس",
+   "text": "فارس",
+   "kind": "word",
+   "lessons": [
+    "fa",
+    "ayn"
+   ],
+   "uses": [
+    "كلمة الدرس «فارس»",
+    "كلمة تمييز «فارس» (من الدرس 12)"
+   ],
+   "file": "gen/fa/word-80958489.mp3"
+  },
+  {
+   "id": "word:فول",
+   "text": "فول",
+   "kind": "word",
+   "lessons": [
+    "fa",
+    "ayn"
+   ],
+   "uses": [
+    "كلمة الدرس «فول»",
+    "كلمة تمييز «فول» (من الدرس 12)"
+   ],
+   "file": "gen/fa/word-543e9298.mp3"
+  },
+  {
+   "id": "word:فيل",
+   "text": "فيل",
+   "kind": "word",
+   "lessons": [
+    "fa",
+    "ayn"
+   ],
+   "uses": [
+    "كلمة الدرس «فيل»",
+    "كلمة تمييز «فيل» (من الدرس 12)"
+   ],
+   "file": "gen/fa/word-a83d4802.mp3"
+  },
+  {
+   "id": "sentence:فرحت منال",
+   "text": "فرحت منال",
+   "kind": "sentence",
+   "lessons": [
+    "fa"
+   ],
+   "uses": [
+    "جملة الكتاب ص 118"
+   ],
+   "file": "gen/fa/sentence-01077311.mp3"
+  },
+  {
+   "id": "sentence:رسم فادي",
+   "text": "رسم فادي",
+   "kind": "sentence",
+   "lessons": [
+    "fa"
+   ],
+   "uses": [
+    "جملة الكتاب ص 118"
+   ],
+   "file": "gen/fa/sentence-14155082.mp3"
+  },
+  {
+   "id": "name_sound:ayn",
+   "text": "هَذا حَرْفُ العين. اِسْمُهُ: عين. وَصَوْتُهُ: عْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "ayn"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/ayn/name_sound-ac60cb60.mp3"
+  },
+  {
+   "id": "syl:عا",
+   "text": "عا",
+   "kind": "syl",
+   "lessons": [
+    "ayn"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/ayn/syl-acaff817.mp3"
+  },
+  {
+   "id": "syl:عو",
+   "text": "عو",
+   "kind": "syl",
+   "lessons": [
+    "ayn"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/ayn/syl-41af4fa6.mp3"
+  },
+  {
+   "id": "syl:عي",
+   "text": "عي",
+   "kind": "syl",
+   "lessons": [
+    "ayn"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/ayn/syl-3faf4c80.mp3"
+  },
+  {
+   "id": "syl:عَ",
+   "text": "عَ",
+   "kind": "syl",
+   "lessons": [
+    "ayn"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/ayn/syl-43af52cc.mp3"
+  },
+  {
+   "id": "syl:عِ",
+   "text": "عِ",
+   "kind": "syl",
+   "lessons": [
+    "ayn"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/ayn/syl-59af756e.mp3"
+  },
+  {
+   "id": "syl:عُ",
+   "text": "عُ",
+   "kind": "syl",
+   "lessons": [
+    "ayn"
+   ],
+   "uses": [
+    "مقطع: الضمة"
+   ],
+   "file": "gen/ayn/syl-44af545f.mp3"
+  },
+  {
+   "id": "syl:عْ",
+   "text": "عْ",
+   "kind": "syl",
+   "lessons": [
+    "ayn"
+   ],
+   "uses": [
+    "مقطع: السكون"
+   ],
+   "file": "gen/ayn/syl-57af7248.mp3"
+  },
+  {
+   "id": "word:عازف",
+   "text": "عازف",
+   "kind": "word",
+   "lessons": [
+    "ayn",
+    "shin"
+   ],
+   "uses": [
+    "كلمة الدرس «عازف»",
+    "كلمة تمييز «عازف» (من الدرس 13)"
+   ],
+   "file": "gen/ayn/word-6369e780.mp3"
+  },
+  {
+   "id": "word:عود",
+   "text": "عود",
+   "kind": "word",
+   "lessons": [
+    "ayn",
+    "shin"
+   ],
+   "uses": [
+    "كلمة الدرس «عود»",
+    "كلمة تمييز «عود» (من الدرس 13)"
+   ],
+   "file": "gen/ayn/word-70a79c81.mp3"
+  },
+  {
+   "id": "word:سعيد",
+   "text": "سعيد",
+   "kind": "word",
+   "lessons": [
+    "ayn",
+    "shin"
+   ],
+   "uses": [
+    "كلمة الدرس «سعيد»",
+    "كلمة تمييز «سعيد» (من الدرس 13)"
+   ],
+   "file": "gen/ayn/word-fa279dfa.mp3"
+  },
+  {
+   "id": "sentence:جاع سعيد",
+   "text": "جاع سعيد",
+   "kind": "sentence",
+   "lessons": [
+    "ayn"
+   ],
+   "uses": [
+    "جملة الكتاب ص 130"
+   ],
+   "file": "gen/ayn/sentence-c4a7ba95.mp3"
+  },
+  {
+   "id": "sentence:عامر لاعب سريع",
+   "text": "عامر لاعب سريع",
+   "kind": "sentence",
+   "lessons": [
+    "ayn"
+   ],
+   "uses": [
+    "جملة الكتاب ص 130"
+   ],
+   "file": "gen/ayn/sentence-dfb24821.mp3"
+  },
+  {
+   "id": "name_sound:shin",
+   "text": "هَذا حَرْفُ الشّين. اِسْمُهُ: شين. وَصَوْتُهُ: شْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "shin"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/shin/name_sound-6722c890.mp3"
+  },
+  {
+   "id": "syl:شا",
+   "text": "شا",
+   "kind": "syl",
+   "lessons": [
+    "shin"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/shin/syl-cc9453fa.mp3"
+  },
+  {
+   "id": "syl:شو",
+   "text": "شو",
+   "kind": "syl",
+   "lessons": [
+    "shin"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/shin/syl-9f940d23.mp3"
+  },
+  {
+   "id": "syl:شي",
+   "text": "شي",
+   "kind": "syl",
+   "lessons": [
+    "shin"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/shin/syl-a1941049.mp3"
+  },
+  {
+   "id": "syl:شَ",
+   "text": "شَ",
+   "kind": "syl",
+   "lessons": [
+    "shin"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/shin/syl-a5941695.mp3"
+  },
+  {
+   "id": "syl:شِ",
+   "text": "شِ",
+   "kind": "syl",
+   "lessons": [
+    "shin"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/shin/syl-9794008b.mp3"
+  },
+  {
+   "id": "syl:شُ",
+   "text": "شُ",
+   "kind": "syl",
+   "lessons": [
+    "shin"
+   ],
+   "uses": [
+    "مقطع: الضمة"
+   ],
+   "file": "gen/shin/syl-a4941502.mp3"
+  },
+  {
+   "id": "syl:شْ",
+   "text": "شْ",
+   "kind": "syl",
+   "lessons": [
+    "shin"
+   ],
+   "uses": [
+    "مقطع: السكون"
+   ],
+   "file": "gen/shin/syl-999403b1.mp3"
+  },
+  {
+   "id": "word:شادي",
+   "text": "شادي",
+   "kind": "word",
+   "lessons": [
+    "shin",
+    "sad"
+   ],
+   "uses": [
+    "كلمة الدرس «شادي»",
+    "كلمة تمييز «شادي» (من الدرس 14)"
+   ],
+   "file": "gen/shin/word-84788b29.mp3"
+  },
+  {
+   "id": "word:عاشور",
+   "text": "عاشور",
+   "kind": "word",
+   "lessons": [
+    "shin",
+    "sad"
+   ],
+   "uses": [
+    "كلمة الدرس «عاشور»",
+    "كلمة تمييز «عاشور» (من الدرس 14)"
+   ],
+   "file": "gen/shin/word-98a7bfa4.mp3"
+  },
+  {
+   "id": "word:رشيد",
+   "text": "رشيد",
+   "kind": "word",
+   "lessons": [
+    "shin",
+    "sad"
+   ],
+   "uses": [
+    "كلمة الدرس «رشيد»",
+    "كلمة تمييز «رشيد» (من الدرس 14)"
+   ],
+   "file": "gen/shin/word-7a96f8db.mp3"
+  },
+  {
+   "id": "sentence:شادي شاعر",
+   "text": "شادي شاعر",
+   "kind": "sentence",
+   "lessons": [
+    "shin"
+   ],
+   "uses": [
+    "جملة الكتاب ص 138"
+   ],
+   "file": "gen/shin/sentence-105b0759.mp3"
+  },
+  {
+   "id": "sentence:شربت فرح شراب توت",
+   "text": "شربت فرح شراب توت",
+   "kind": "sentence",
+   "lessons": [
+    "shin"
+   ],
+   "uses": [
+    "جملة الكتاب ص 138"
+   ],
+   "file": "gen/shin/sentence-11a3a382.mp3"
+  },
+  {
+   "id": "name_sound:sad",
+   "text": "هَذا حَرْفُ الصّاد. اِسْمُهُ: صاد. وَصَوْتُهُ: صْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "sad"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/sad/name_sound-be270384.mp3"
+  },
+  {
+   "id": "syl:صا",
+   "text": "صا",
+   "kind": "syl",
+   "lessons": [
+    "sad"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/sad/syl-9c9815d3.mp3"
+  },
+  {
+   "id": "syl:صو",
+   "text": "صو",
+   "kind": "syl",
+   "lessons": [
+    "sad"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/sad/syl-8997f7ea.mp3"
+  },
+  {
+   "id": "syl:صي",
+   "text": "صي",
+   "kind": "syl",
+   "lessons": [
+    "sad"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/sad/syl-8797f4c4.mp3"
+  },
+  {
+   "id": "syl:صَ",
+   "text": "صَ",
+   "kind": "syl",
+   "lessons": [
+    "sad"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/sad/syl-8397ee78.mp3"
+  },
+  {
+   "id": "syl:صِ",
+   "text": "صِ",
+   "kind": "syl",
+   "lessons": [
+    "sad"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/sad/syl-91980482.mp3"
+  },
+  {
+   "id": "syl:صُ",
+   "text": "صُ",
+   "kind": "syl",
+   "lessons": [
+    "sad"
+   ],
+   "uses": [
+    "مقطع: الضمة"
+   ],
+   "file": "gen/sad/syl-8497f00b.mp3"
+  },
+  {
+   "id": "syl:صْ",
+   "text": "صْ",
+   "kind": "syl",
+   "lessons": [
+    "sad"
+   ],
+   "uses": [
+    "مقطع: السكون"
+   ],
+   "file": "gen/sad/syl-8f98015c.mp3"
+  },
+  {
+   "id": "word:صالح",
+   "text": "صالح",
+   "kind": "word",
+   "lessons": [
+    "sad",
+    "qaf"
+   ],
+   "uses": [
+    "كلمة الدرس «صالح»",
+    "كلمة تمييز «صالح» (من الدرس 15)"
+   ],
+   "file": "gen/sad/word-e9594baa.mp3"
+  },
+  {
+   "id": "word:صوص",
+   "text": "صوص",
+   "kind": "word",
+   "lessons": [
+    "sad",
+    "qaf"
+   ],
+   "uses": [
+    "كلمة الدرس «صوص»",
+    "كلمة تمييز «صوص» (من الدرس 15)"
+   ],
+   "file": "gen/sad/word-acd0f747.mp3"
+  },
+  {
+   "id": "word:عصير",
+   "text": "عصير",
+   "kind": "word",
+   "lessons": [
+    "sad",
+    "qaf"
+   ],
+   "uses": [
+    "كلمة الدرس «عصير»",
+    "كلمة تمييز «عصير» (من الدرس 15)"
+   ],
+   "file": "gen/sad/word-ac2eac9e.mp3"
+  },
+  {
+   "id": "sentence:صامت صباح",
+   "text": "صامت صباح",
+   "kind": "sentence",
+   "lessons": [
+    "sad"
+   ],
+   "uses": [
+    "جملة الكتاب ص 146"
+   ],
+   "file": "gen/sad/sentence-293d0142.mp3"
+  },
+  {
+   "id": "sentence:عصفور صابر جميل",
+   "text": "عصفور صابر جميل",
+   "kind": "sentence",
+   "lessons": [
+    "sad"
+   ],
+   "uses": [
+    "جملة الكتاب ص 146"
+   ],
+   "file": "gen/sad/sentence-7f7ad07c.mp3"
+  },
+  {
+   "id": "name_sound:qaf",
+   "text": "هَذا حَرْفُ القاف. اِسْمُهُ: قاف. وَصَوْتُهُ: قْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "qaf"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/qaf/name_sound-f6f6f930.mp3"
+  },
+  {
+   "id": "syl:قا",
+   "text": "قا",
+   "kind": "syl",
+   "lessons": [
+    "qaf"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/qaf/syl-ac847358.mp3"
+  },
+  {
+   "id": "syl:قو",
+   "text": "قو",
+   "kind": "syl",
+   "lessons": [
+    "qaf"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/qaf/syl-8b843f65.mp3"
+  },
+  {
+   "id": "syl:قي",
+   "text": "قي",
+   "kind": "syl",
+   "lessons": [
+    "qaf"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/qaf/syl-89843c3f.mp3"
+  },
+  {
+   "id": "syl:قَ",
+   "text": "قَ",
+   "kind": "syl",
+   "lessons": [
+    "qaf"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/qaf/syl-858435f3.mp3"
+  },
+  {
+   "id": "syl:قِ",
+   "text": "قِ",
+   "kind": "syl",
+   "lessons": [
+    "qaf"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/qaf/syl-a384652d.mp3"
+  },
+  {
+   "id": "syl:قُ",
+   "text": "قُ",
+   "kind": "syl",
+   "lessons": [
+    "qaf"
+   ],
+   "uses": [
+    "مقطع: الضمة"
+   ],
+   "file": "gen/qaf/syl-84843460.mp3"
+  },
+  {
+   "id": "syl:قْ",
+   "text": "قْ",
+   "kind": "syl",
+   "lessons": [
+    "qaf"
+   ],
+   "uses": [
+    "مقطع: السكون"
+   ],
+   "file": "gen/qaf/syl-a1846207.mp3"
+  },
+  {
+   "id": "word:قاسم",
+   "text": "قاسم",
+   "kind": "word",
+   "lessons": [
+    "qaf",
+    "tha"
+   ],
+   "uses": [
+    "كلمة الدرس «قاسم»",
+    "كلمة تمييز «قاسم» (من الدرس 16)"
+   ],
+   "file": "gen/qaf/word-05b43d9e.mp3"
+  },
+  {
+   "id": "word:نقود",
+   "text": "نقود",
+   "kind": "word",
+   "lessons": [
+    "qaf",
+    "tha"
+   ],
+   "uses": [
+    "كلمة الدرس «نقود»",
+    "كلمة تمييز «نقود» (من الدرس 16)"
+   ],
+   "file": "gen/qaf/word-41f93f6c.mp3"
+  },
+  {
+   "id": "word:فقير",
+   "text": "فقير",
+   "kind": "word",
+   "lessons": [
+    "qaf",
+    "tha"
+   ],
+   "uses": [
+    "كلمة الدرس «فقير»",
+    "كلمة تمييز «فقير» (من الدرس 16)"
+   ],
+   "file": "gen/qaf/word-f9b58f63.mp3"
+  },
+  {
+   "id": "sentence:سنابل قمح",
+   "text": "سنابل قمح",
+   "kind": "sentence",
+   "lessons": [
+    "qaf"
+   ],
+   "uses": [
+    "جملة الكتاب ص 158"
+   ],
+   "file": "gen/qaf/sentence-f53b9a40.mp3"
+  },
+  {
+   "id": "sentence:صندوق نقود",
+   "text": "صندوق نقود",
+   "kind": "sentence",
+   "lessons": [
+    "qaf"
+   ],
+   "uses": [
+    "جملة الكتاب ص 158"
+   ],
+   "file": "gen/qaf/sentence-2d7dc329.mp3"
+  },
+  {
+   "id": "sentence:حقلي جميل",
+   "text": "حقلي جميل",
+   "kind": "sentence",
+   "lessons": [
+    "qaf"
+   ],
+   "uses": [
+    "جملة الكتاب ص 158"
+   ],
+   "file": "gen/qaf/sentence-6fe3bc30.mp3"
+  },
+  {
+   "id": "name_sound:tha",
+   "text": "هَذا حَرْفُ الثّاء. اِسْمُهُ: ثاء. وَصَوْتُهُ: ثْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "tha"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/tha/name_sound-2f5d5a37.mp3"
+  },
+  {
+   "id": "syl:ثا",
+   "text": "ثا",
+   "kind": "syl",
+   "lessons": [
+    "tha"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/tha/syl-bcd8ef89.mp3"
+  },
+  {
+   "id": "syl:ثو",
+   "text": "ثو",
+   "kind": "syl",
+   "lessons": [
+    "tha"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/tha/syl-65d86694.mp3"
+  },
+  {
+   "id": "syl:ثي",
+   "text": "ثي",
+   "kind": "syl",
+   "lessons": [
+    "tha"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/tha/syl-67d869ba.mp3"
+  },
+  {
+   "id": "syl:ثَ",
+   "text": "ثَ",
+   "kind": "syl",
+   "lessons": [
+    "tha"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/tha/syl-63d8636e.mp3"
+  },
+  {
+   "id": "syl:ثِ",
+   "text": "ثِ",
+   "kind": "syl",
+   "lessons": [
+    "tha"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/tha/syl-4dd840cc.mp3"
+  },
+  {
+   "id": "syl:ثُ",
+   "text": "ثُ",
+   "kind": "syl",
+   "lessons": [
+    "tha"
+   ],
+   "uses": [
+    "مقطع: الضمة"
+   ],
+   "file": "gen/tha/syl-64d86501.mp3"
+  },
+  {
+   "id": "syl:ثْ",
+   "text": "ثْ",
+   "kind": "syl",
+   "lessons": [
+    "tha"
+   ],
+   "uses": [
+    "مقطع: السكون"
+   ],
+   "file": "gen/tha/syl-4fd843f2.mp3"
+  },
+  {
+   "id": "word:ثابت",
+   "text": "ثابت",
+   "kind": "word",
+   "lessons": [
+    "tha",
+    "kha"
+   ],
+   "uses": [
+    "كلمة الدرس «ثابت»",
+    "كلمة تمييز «ثابت» (من الدرس 17)"
+   ],
+   "file": "gen/tha/word-40b3dce5.mp3"
+  },
+  {
+   "id": "word:منثور",
+   "text": "منثور",
+   "kind": "word",
+   "lessons": [
+    "tha",
+    "kha"
+   ],
+   "uses": [
+    "كلمة الدرس «منثور»",
+    "كلمة تمييز «منثور» (من الدرس 17)"
+   ],
+   "file": "gen/tha/word-e7138e08.mp3"
+  },
+  {
+   "id": "word:ثيران",
+   "text": "ثيران",
+   "kind": "word",
+   "lessons": [
+    "tha",
+    "kha"
+   ],
+   "uses": [
+    "كلمة الدرس «ثيران»",
+    "كلمة تمييز «ثيران» (من الدرس 17)"
+   ],
+   "file": "gen/tha/word-90fcdf9e.mp3"
+  },
+  {
+   "id": "sentence:ثابت صديق عثمان",
+   "text": "ثابت صديق عثمان",
+   "kind": "sentence",
+   "lessons": [
+    "tha"
+   ],
+   "uses": [
+    "جملة الكتاب ص 166"
+   ],
+   "file": "gen/tha/sentence-4e6fa1c4.mp3"
+  },
+  {
+   "id": "sentence:حرث مازن حقل عادل",
+   "text": "حرث مازن حقل عادل",
+   "kind": "sentence",
+   "lessons": [
+    "tha"
+   ],
+   "uses": [
+    "جملة الكتاب ص 166"
+   ],
+   "file": "gen/tha/sentence-973f8f61.mp3"
+  },
+  {
+   "id": "name_sound:kha",
+   "text": "هَذا حَرْفُ الخاء. اِسْمُهُ: خاء. وَصَوْتُهُ: خْ.",
+   "kind": "name_sound",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "اسم الحرف وصوته"
+   ],
+   "file": "gen/kha/name_sound-f57be91e.mp3"
+  },
+  {
+   "id": "syl:خا",
+   "text": "خا",
+   "kind": "syl",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "مقطع: المدّ بالألف"
+   ],
+   "file": "gen/kha/syl-4cde1b74.mp3"
+  },
+  {
+   "id": "syl:خو",
+   "text": "خو",
+   "kind": "syl",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "مقطع: المدّ بالواو"
+   ],
+   "file": "gen/kha/syl-63de3fa9.mp3"
+  },
+  {
+   "id": "syl:خي",
+   "text": "خي",
+   "kind": "syl",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "مقطع: المدّ بالياء"
+   ],
+   "file": "gen/kha/syl-61de3c83.mp3"
+  },
+  {
+   "id": "syl:خَ",
+   "text": "خَ",
+   "kind": "syl",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "مقطع: الفتحة"
+   ],
+   "file": "gen/kha/syl-65de42cf.mp3"
+  },
+  {
+   "id": "syl:خِ",
+   "text": "خِ",
+   "kind": "syl",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "مقطع: الكسرة"
+   ],
+   "file": "gen/kha/syl-5bde3311.mp3"
+  },
+  {
+   "id": "syl:خُ",
+   "text": "خُ",
+   "kind": "syl",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "مقطع: الضمة"
+   ],
+   "file": "gen/kha/syl-64de413c.mp3"
+  },
+  {
+   "id": "syl:خْ",
+   "text": "خْ",
+   "kind": "syl",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "مقطع: السكون"
+   ],
+   "file": "gen/kha/syl-59de2feb.mp3"
+  },
+  {
+   "id": "word:خالد",
+   "text": "خالد",
+   "kind": "word",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "كلمة الدرس «خالد»"
+   ],
+   "file": "gen/kha/word-3d2f7e47.mp3"
+  },
+  {
+   "id": "word:صخور",
+   "text": "صخور",
+   "kind": "word",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "كلمة الدرس «صخور»"
+   ],
+   "file": "gen/kha/word-dbbe4025.mp3"
+  },
+  {
+   "id": "word:نخيل",
+   "text": "نخيل",
+   "kind": "word",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "كلمة الدرس «نخيل»"
+   ],
+   "file": "gen/kha/word-bc89a08b.mp3"
+  },
+  {
+   "id": "sentence:بستان نخيل",
+   "text": "بستان نخيل",
+   "kind": "sentence",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "جملة الكتاب ص 174"
+   ],
+   "file": "gen/kha/sentence-e108cb84.mp3"
+  },
+  {
+   "id": "sentence:خاتم خلود جميل",
+   "text": "خاتم خلود جميل",
+   "kind": "sentence",
+   "lessons": [
+    "kha"
+   ],
+   "uses": [
+    "جملة الكتاب ص 174"
+   ],
+   "file": "gen/kha/sentence-68da844c.mp3"
+  }
+ ]
+}
